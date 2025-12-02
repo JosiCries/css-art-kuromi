@@ -1,0 +1,385 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --backgroundColor: #ffe8ee;
+  --borderColor: #030301;
+  --darkGrey: #383838;
+  --lightPink: #ffaabf;
+  --body: #ffffff;
+}
+
+body {
+  background-color: var(--backgroundColor);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+div {
+  position: absolute;
+}
+
+.Kuromi {
+  position: relative;
+  width: 500px;
+  aspect-ratio: 2/3;
+  flex-shrink: 0;
+}
+
+.head {
+  width: 295px;
+  height: 220px;
+  background: var(--darkGrey);
+  border: 8px solid var(--borderColor);
+  left: 95px;
+  top: 188px;
+  border-radius: 180px 180px 130px 130px;
+}
+
+.earsCircle {
+  width: 32px;
+  height: 32px;
+  left: 55px;
+  top: 110px;
+  background: var(--darkGrey);
+  border-radius: 50%;
+  border: 8px solid var(--borderColor);
+}
+
+#earCircleRight {
+  left: auto;
+  right: 58px;
+  top: 115px;
+}
+
+.earsBody {
+  width: 135px;
+  height: 120px;
+  background: var(--darkGrey);
+  left: 45px;
+  top: 125px;
+  rotate: -40deg;
+  clip-path: polygon(25% 100%, 8% 78%, 53% 0%, 91% 85%, 78% 100%);
+}
+
+#earRight {
+  left: auto;
+  right: 55px;
+  rotate: 40deg;
+}
+
+#earsShadow {
+  transform: scale(1.15);
+  background: var(--borderColor);
+  top: 118px;
+  left: 39px;
+}
+
+#earsShadowRight {
+  transform: scale(1.15);
+  background: var(--borderColor);
+  left: auto;
+  top: 117px;
+  right: 50px;
+  rotate: 40deg;
+}
+
+.face {
+  width: 228px;
+  height: 127px;
+  background: var(--body);
+  left: 129px;
+  top: 280px;
+  border-radius: 180px 180px 150px 150px;
+  clip-path: polygon(50% 15%, 70% 0, 100% 0, 100% 100%, 0 100%, 0 0, 30% 0);
+  border: 8px solid var(--borderColor);
+}
+
+.face::before {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 0;
+  border-left: 63px solid transparent;
+  border-right: 63px solid transparent;
+  border-top: 27px solid var(--borderColor);
+  left: 43px;
+  top: -6px;
+}
+
+.eyes {
+  width: 25px;
+  height: 35px;
+  background: var(--borderColor);
+  border-radius: 50%;
+  left: 165px;
+  top: 323px;
+  box-shadow: 132px 0;
+}
+
+.eyesWing {
+  width: 20px;
+  height: 5px;
+  background: var(--borderColor);
+  border-radius: 38%;
+  border-bottom: 0;
+  left: 160px;
+  top: 324px;
+  rotate: 40deg;
+}
+
+#eyesWingRight {
+  left: auto;
+  right: 172px;
+  rotate: -40deg;
+}
+
+.nose {
+  width: 15px;
+  height: 10px;
+  background: var(--lightPink);
+  left: 235px;
+  top: 357px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 5px var(--borderColor);
+}
+
+.skull {
+  width: 75px;
+  height: 68px;
+  top: 221px;
+  left: 206px;
+}
+
+.skullHead {
+  width: 75px;
+  height: 58px;
+  background: var(--lightPink);
+  border-radius: 70px 70px 40px 40px;
+  border: 4px solid var(--borderColor);
+}
+
+.skullEyes {
+  width: 15px;
+  height: 20px;
+  background: var(--borderColor);
+  border-radius: 50%;
+  left: 12px;
+  top: 28px;
+  rotate: 10deg;
+}
+
+#skullEyesRight {
+  left: auto;
+  right: 12px;
+  rotate: -10deg;
+}
+
+.skullMouth {
+  width: 33px;
+  height: 11px;
+  background: var(--lightPink);
+  left: 22px;
+  top: 54px;
+  border-radius: 0 0 5px 5px;
+}
+
+.skullMouthBorder {
+  left: 22px;
+  top: 54px;
+  border-radius: 0 0 5px 5px;
+  width: 14px;
+  height: 9px;
+  top: 58px;
+  border: 4px solid var(--borderColor);
+  border-top: 0;
+}
+
+#skullMouthBorderRight {
+  left: auto;
+  right: 20px;
+}
+
+#skullMouthBorderMiddle {
+  left: 32px;
+  width: 12.4px;
+}
+
+.skullBorderCircle {
+  width: 4px;
+  height: 4px;
+  background: var(--borderColor);
+  border-radius: 50%;
+  left: 32px;
+  top: 56px;
+  box-shadow: 9.1px 0 var(--borderColor);
+}
+
+.skullBorderFiller {
+  width: 4px;
+  height: 4px;
+  background: var(--borderColor);
+  left: 22px;
+  top: 54px;
+  border-radius: 0 20px 0 0;
+}
+
+#skullBorderFillerRight {
+  left: auto;
+  right: 20px;
+  border-radius: 20px 0 0 0;
+}
+
+.body {
+  width: 245px;
+  height: 172px;
+  left: 120px;
+  top: 400px;
+}
+
+.collar {
+  border-left: 118px solid transparent;
+  border-right: 118px solid transparent;
+  border-bottom: 90px solid var(--borderColor);
+  left: 4px;
+  top: -67px;
+}
+
+.collar::after {
+  content: "";
+  position: absolute;
+  border-left: 100px solid transparent;
+  border-right: 100px solid transparent;
+  border-bottom: 60px solid var(--darkGrey);
+  left: -100px;
+  top: 24px;
+}
+
+.collarFill {
+  width: 50px;
+  height: 30px;
+  background: var(--darkGrey);
+  left: 97px;
+  top: 15px;
+}
+
+.collarCircle {
+  width: 22px;
+  height: 22px;
+  background: var(--darkGrey);
+  border-radius: 50%;
+  border: 6px solid var(--borderColor);
+  top: 8px;
+}
+
+#collarCircleRight {
+  left: auto;
+  right: 0px;
+}
+
+.bodyBackGround {
+  width: 30px;
+  height: 50px;
+  background: var(--body);
+  rotate: 30deg;
+  left: 22px;
+  top: 10px;
+  border-radius: 0 0 0 4px;
+  border: 8px solid var(--borderColor);
+}
+
+#bodyBackGroundRight {
+  transform: scaleX(-1);
+  rotate: -30deg;
+  left: auto;
+  right: 23px;
+}
+
+#bodyBackGroundBottomRight {
+  rotate: 102deg;
+  left: 130px;
+  top: 116px;
+}
+
+#bodyBackGroundBottomLeft {
+  rotate: 80deg;
+  left: 90px;
+  top: 116px;
+}
+
+.hands {
+  width: 58px;
+  height: 61px;
+  background: var(--body);
+  border-radius: 50%;
+  left: 10px;
+  top: 28px;
+  rotate: 20deg;
+  border: 8px solid var(--borderColor);
+}
+
+#handsRight {
+  left: auto;
+  right: 11px;
+  rotate: -20deg;
+}
+
+.feet {
+  width: 98px;
+  height: 98px;
+  background: var(--body);
+  border-radius: 50%;
+  top: 73px;
+  left: 5px;
+  border: 8px solid var(--borderColor);
+}
+
+#feetRight {
+  left: auto;
+  right: 5px;
+}
+
+.heart {
+  width: 165px;
+  height: 152px;
+  left: 40px;
+  top: 11px;
+}
+
+.heart::before,
+.heart::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 88px;
+  height: 140px;
+  border-radius: 50px 50px 0 0;
+  background: var(--lightPink);
+}
+
+.heart::before {
+  left: 82px;
+  top: 8px;
+  transform: rotate(-48deg);
+  transform-origin: 0 100%;
+}
+
+.heart::after {
+  left: -5px;
+  top: 8px;
+  transform: rotate(48deg);
+  transform-origin: 100% 100%;
+}
+
+#heartShadow {
+  scale: 1.12;
+}
+
+#heartShadow::before,
+#heartShadow::after {
+  background: var(--borderColor);
+}
